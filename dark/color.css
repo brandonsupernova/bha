@@ -302,7 +302,7 @@
   --colorborderdecorativelightgreyfaded: #8080804d;
   --colorborderdecorativegreyfaded: #6f829c4d;
   --colorbrandbase: #a74a7f;
-  --colortest: #ffffff;
+  --colortest: #bf2424;
   /* Used for error backgrunds */
   --colorsemanticerrorbackground: var(--colorpalettered100);
   --colorsemanticerrorborder: var(--colorpalettered600);
