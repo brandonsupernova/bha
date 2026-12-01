@@ -17,6 +17,10 @@
       "string": {
         "value": "String value",
         "type": "string"
+      },
+      "regularstr": {
+        "value": "400",
+        "type": "string"
       }
     },
     "fontfamily": {

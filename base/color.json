@@ -1048,21 +1048,39 @@
       }
     },
     "semantic": {
-      "info": {
-        "infobackground": {
-          "value": "rgb(224, 241, 254)",
+      "success": {
+        "info": {
+          "infobackground": {
+            "value": "rgb(224, 241, 254)",
+            "type": "color"
+          },
+          "infoborder": {
+            "value": "rgb(81, 150, 221)",
+            "type": "color"
+          },
+          "infocolor": {
+            "value": "rgb(58, 121, 189)",
+            "type": "color"
+          },
+          "infoicon": {
+            "value": "rgb(48, 108, 165)",
+            "type": "color"
+          }
+        },
+        "successbackground": {
+          "value": "{color.palette.green.green100}",
           "type": "color"
         },
-        "infoborder": {
-          "value": "rgb(81, 150, 221)",
+        "successborder": {
+          "value": "{color.palette.green.green400}",
           "type": "color"
         },
-        "infocolor": {
-          "value": "rgb(58, 121, 189)",
+        "successcolor": {
+          "value": "{color.palette.green.green900}",
           "type": "color"
         },
-        "infoicon": {
-          "value": "rgb(48, 108, 165)",
+        "successicon": {
+          "value": "{color.palette.green.green800}",
           "type": "color"
         }
       },
@@ -1171,24 +1189,6 @@
         },
         "salecolor": {
           "value": "{color.palette.neutral.neutral0}",
-          "type": "color"
-        }
-      },
-      "success": {
-        "successbackground": {
-          "value": "{color.palette.green.green100}",
-          "type": "color"
-        },
-        "successborder": {
-          "value": "{color.palette.green.green400}",
-          "type": "color"
-        },
-        "successcolor": {
-          "value": "{color.palette.green.green900}",
-          "type": "color"
-        },
-        "successicon": {
-          "value": "{color.palette.green.green800}",
           "type": "color"
         }
       },
@@ -1378,6 +1378,10 @@
       }
     },
     "color": {
+      "test": {
+        "value": "rgb(191, 36, 36)",
+        "type": "color"
+      },
       "color": {
         "value": "{color.foreground.neutral}",
         "type": "color"
