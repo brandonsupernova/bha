@@ -79,6 +79,22 @@
       "number2": {
         "value": "0px",
         "type": "dimension"
+      },
+      "regularnr": {
+        "value": "400px",
+        "type": "dimension"
+      },
+      "medium": {
+        "value": "500px",
+        "type": "dimension"
+      },
+      "semibold": {
+        "value": "600px",
+        "type": "dimension"
+      },
+      "bold": {
+        "value": "700px",
+        "type": "dimension"
       }
     },
     "borderradius": {
